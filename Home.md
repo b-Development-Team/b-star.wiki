@@ -1,1 +1,1 @@
-Welcome to the b-star wiki!
+[TODO: link to starter guide, maybe subdivide commands to seperate wiki pages]
