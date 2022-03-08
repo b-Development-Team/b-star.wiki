@@ -1,1 +1,1 @@
-[TODO: link to starter guide, maybe subdivide commands to seperate wiki pages]
+[TODO: link to starter guide, and the function categories]
