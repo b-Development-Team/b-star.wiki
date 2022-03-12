@@ -1,1 +1,1 @@
-[TODO: link to starter guide, and the function categories]
+Welcome to the B* documentation. This is simply the landing page. Below are the categories of functions [and the starter guide!]
