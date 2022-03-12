@@ -1,0 +1,1 @@
+**[[Numbers n' Vars|Numeric and variable functions]] || [[Arrays|Array related functions]] || [[Strings|String functions]] || [[Control flow|Control flow]] || [[#|Comments]] || [[Meta|Metafunctions]]**
