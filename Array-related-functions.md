@@ -4,42 +4,42 @@ An array of arguments inputted ran by the user.
 (user runs `b/tag example 2 hello 101)
 
 > [ARGS]
-[2, 'hello', 101]
+[2, "hello", 101]
 
 > [ARGS 1]
-'hello'
+"hello"
 ```
 ## array
 Creates an array
 ```scala
-> [ARRAY 2 'hello' 101]
-[2, 'hello', 101]
+> [ARRAY 2 "hello" 101]
+[2, "hello", 101]
 ```
 ## choose
 Randomly chooses a item inside an array
 ```scala
-> [CHOOSE [ARRAY 2 'hello' 101]]
+> [CHOOSE [ARRAY 2 "hello" 101]]
 "hello"
 
-> [LOOP 10 [CHOOSE [ARRAY 2 'hello' 101]]]
-['hello', 2, 101, 'hello', 2, 101, 2, 101, 101, 'hello']
+> [LOOP 10 [CHOOSE [ARRAY 2 "hello" 101]]]
+["hello", 2, 101, "hello", 2, 101, 2, 101, 101, "hello"]
 ```
 ## find
 (WIP)
 ## index
 Get an item inside an array at a certain index
 ```scala
-> [INDEX [ARRAY 2 'hello' 101] 0]
+> [INDEX [ARRAY 2 "hello" 101] 0]
 2
 
-> [INDEX [ARRAY 2 'hello' 101] 1]
-'hello'
+> [INDEX [ARRAY 2 "hello" 101] 1]
+"hello"
 
 ```
 
 You can also use negative numbers:
 ```scala
-> [INDEX [ARRAY 2 'hello' 101] -1]
+> [INDEX [ARRAY 2 "hello" 101] -1]
 101
 ```
 ## split
