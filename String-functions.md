@@ -13,7 +13,7 @@ Puts two or more strings together.
 Ex. `[CONCAT "ja" "ja"]` -> `jaja`
 ## j
 the best command. Outputs "j" as many times as the number you send next.
-[image](https://user-images.githubusercontent.com/49661996/158074690-36d13a07-5954-45b2-b1f9-89b079427d0e.png)
+[[https://user-images.githubusercontent.com/49661996/158074690-36d13a07-5954-45b2-b1f9-89b079427d0e.png]]
 
 👍
 ## length
