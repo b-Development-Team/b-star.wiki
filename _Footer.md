@@ -1,1 +1,1 @@
-**[[Numbers n' Vars|Numeric and variable functions]] || [[Arrays|Array related functions]] || [[Strings|String functions]] || [[Control flow|Control flow]] || [[Meta|Metafunctions]] || [[#|Comments]] || [[How do I start?|Starter guide]]**
+**[[Numbers n' Vars|Numeric and variable functions]] || [[Arrays|Array related functions]] || [[Strings|String functions]] || [[Control flow|Control flow]] || [[Meta|Meta functions]] || [[#|Comments]] || [[How do I start?|Starter guide]]**
