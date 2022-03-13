@@ -1,7 +1,7 @@
 ## args
-An array of arguments inputted ran by the user.
+An array of arguments inputted by the user.
 ```scala
-(user runs `b/tag example 2 hello 101)
+(in this example, the user runs b/tag example 2 hello 101)
 
 > [ARGS]
 [2, "hello", 101]
