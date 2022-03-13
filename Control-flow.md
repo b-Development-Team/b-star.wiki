@@ -1,5 +1,16 @@
+# Control flow
 ## compare
+Determines if a given statement is true. 
+Ex. `[COMPARE 3 == 3]` -> `true`, `[COMPARE 5 == 3]`-> `false`
 ## if
+Takes in 3 arguments. If the first argument's requirements are filled, the second argument is run. If not, the third argument is run.
+Ex. `b/run [IF [COMPARE 7 == 3] [USERNAME] "no idito"]`-> `no idito`, `[IF [COMPARE 3 == 3] [USERNAME] "no idito"]`-> `Navy` 
 ## loop
+Takes in code as an argument, and then repeats it 'X' times.
+Ex. `[LOOP [CHOOSECHAR "abcdefgh12345"] 10]`-> `['1', 'e', '4', 'd', 'c', 'g', 'g', 'e', 'h', 'f']`
 ## try
+Tries to run code. If the code returns an error, it runs the second argument given.
+Ex. `[TRY [MATH 0 / 0] "hello"]`-> `hello`
 ## while
+Runs the second argument repeatedly until the first argument is false.
+Ex. `[DEFINE child 0] [WHILE [COMPARE [VAR child] < 10] [DEFINE child [ADD [VAR child] 1]]] "help i am in the basement "]`-> `help i am in the basement help i am in the basement help i am in the basement help i am in the basement help i am in the basement help i am in the basement help i am in the basement help i am in the basement help i am in the basement help i am in the basement `
