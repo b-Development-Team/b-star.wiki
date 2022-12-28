@@ -17,7 +17,7 @@ Hello, World!
 
 like B++, B* effectively echos any strings given to it!
 
-## 2. B* Functions
+## 2. How functions work
 
 Think of a function as a machine that takes an input, changes said input then outputs the manipulated input.
 Take the function `[REPEAT]`. In this instance, the machine would repeat something a given amount of times.
@@ -56,6 +56,8 @@ The type of data you input to a function can change the way the function works.
 
 Some functions will always output to a specific type, and this will be addressed in the documentation. For example, `[DIV]` will always output a `float`.
 
+There are functions for each of these types that allow you to convert data to that type.
+
 ## 4. Globals
 After a tag runs, all variables created will be deleted. But what if you wanted a variable to stay? This is where global variables come in. These variables will stay even after running, and can be read by other tags!
 To define a global variable, use `[GLOBAL DEFINE]`. To read a global variable, use `[GLOBAL VAR]` They both act the same as it's regular counterparts.
@@ -65,7 +67,7 @@ Everyone's tags can read all global variables, but only the owners tags can edit
 
 ⚠️ **warning: currently you can only use the [GLOBAL] function up to 50 times when a tag runs (this is temporary)**
 
-## 5. Making your own function!
+## 5. Making your own function! (WIP)
 You can create your own functions using the `[FUNCTION]` function...
 Let's say we want to create a function that gets the square root of a number.
 
@@ -73,7 +75,24 @@ We can do this:
 ```scala
 [FUNCTION root {"number"} [POW [VAR number] 0.5]]
 ```
-## 6. Creating arguments...
+
+## 6. Starting an argument (WIP)
+Arguments let users give inputs for your tag! Ok so, I want to make a tag called `e` that repeats 'e' an X number of times based on input by the user
+
+To do this, we can use `[ARGS]`.
+
 ## 7. Importing functions
+Lets say there is a tag called `root`, which has the code in the previous Chapter 5. How could I access that function without re-inventing the wheel?
+This is where `[IMPORT]` comes in. It can import any `[FUNCTION]` from a tag. To import `root`, we just have to do`[IMPORT root]`
+at the start of our code, and now we can freely use it just like any other function!
+
 ## 8. Publishing your tag
-You can publish your tag by 
+Here are some helpful commands on publishing your tag!
+| Command | Description |
+|--|--|
+| tc/bstar run [code (or a file)]| Runs B* code. |
+| tc/bstar create [name] [code (or a file)]| Creates a tag. |
+| tc/bstar edit [name] [code (or a file)]| Edits a tag you've made. |
+| tc/bstar info | Gives a list of most-used tags! |
+| tc/bstar info [name] | Gives statistics on a tag, including its code. |
+| tc/bstar delete | Deletes a tag you've made. There is no confirmation! |
