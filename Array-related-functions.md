@@ -1,7 +1,9 @@
 ## args
-An array of arguments inputted by the user.Format: [ARGS n]
-> n must be an integer or blank.
-
+An array of arguments inputted by the user.
+```
+Format: [ARGS n]
+--> n: must be an integer or blank.
+```
 ```scala
 (in this example, the user runs b/tag example 2 hello 101)
 
@@ -12,16 +14,28 @@ An array of arguments inputted by the user.Format: [ARGS n]
 "hello"
 ```
 ## array
-Creates an array
+Creates an array.
+```
+Format: [ARGS i1 i2 i3...]
+--> i: can be anything
+```
 ```scala
 > [ARRAY 2 "hello" 101]
 [2, "hello", 101]
 ```
 ## choose
-Randomly chooses a item inside an array
+Randomly chooses a item inside an array, a character from a string, or from one of multiple items.
+```
+Format: [CHOOSE a] / [CHOOSE i1 i2 i3...]
+--> a: must be a string or an array.
+--> i: can be anything
+```
 ```scala
 > [CHOOSE [ARRAY 2 "hello" 101]]
 "hello"
+
+> [CHOOSE "hello"]
+"e"
 
 > [LOOP 10 [CHOOSE [ARRAY 2 "hello" 101]]]
 ["hello", 2, 101, "hello", 2, 101, 2, 101, 101, "hello"]
