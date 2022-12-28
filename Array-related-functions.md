@@ -48,3 +48,9 @@ You can also use negative numbers:
 (WIP)
 ## joinall
 (WIP)
+## map
+Iterates over an array. `map.iterator` is set for each element in the array.
+```scala
+> [MAP [ADD [VAR map.iterator] 5] [ARRAY 1 2 3]]
+[7, 8, 9]
+```
