@@ -1,5 +1,7 @@
 ## args
-An array of arguments inputted by the user.
+An array of arguments inputted by the user.Format: [ARGS n]
+> n must be an integer or blank.
+
 ```scala
 (in this example, the user runs b/tag example 2 hello 101)
 
@@ -43,7 +45,11 @@ You can also use negative numbers:
 101
 ```
 ## split
-(WIP)
+Split a string into an array with a specified separator.
+```scala
+> [SPLIT "abacaba" "b"]
+["a", "aca", "a"] 
+```
 ## join
 (WIP)
 ## joinall
