@@ -3,6 +3,8 @@ last updated 28/12/2022
 
 Welcome to the B* Starter Guide! B* is a programming language that is used in TBOTC's tag system. A **tag** is a user-made command [...]
 
+If you already know B++, check out the [changelog](), and Chapters 3, 5 and 7.
+
 ## 0. Let's Run
 
 To run B* code, type `tc/bstar run` following your code. Your code can either be a message or a text file!
@@ -15,15 +17,17 @@ Hello world is actually very simple, all you have to do is type:
 Hello, World!
 ```
 
-like B++, B* effectively echos any strings given to it!
+like B++, B* effectively echos any strings given to it! Unforunately, this also means the example does not teach you anything about B*! So, lets create a more advanced "Hello, World!" using functions!
 
 ## 2. How functions work
 
 Think of a function as a machine that takes an input, changes said input then outputs the manipulated input.
 Take the function `[REPEAT]`. In this instance, the machine would repeat something a given amount of times.
 
+All functions require inputs called **parameters**. For example, `[REPEAT]` has the parameters `string` & `amount`. Some functions have optional parameters, and some even have infinite parameters (`[CONCAT]` for example!)
+
 Functions can be **nested**, to create more complex programs.
-This is called fundalmental to a concept called functional programming.
+This is a fundamental concept in functional programming. In the computer science realm, B* is a [Lazy language](https://en.wikipedia.org/wiki/Lazy_evaluation).
 
 Here is an example of a nested function:
 
@@ -41,7 +45,7 @@ The string `"Hello, World! "` will then be repeated `10` times to give the outpu
 Hello, World! Hello, World! Hello, World! Hello, World! Hello, World! Hello, World! Hello, World! Hello, World! Hello, World! Hello, World!
 ```
 
-_Also notice how the space at the end was cut off. B* automatically trims any spaces at the start or end of the output. This is only done at the end of the program, not during._
+🤔 _Notice how the space at the end was cut off. B* automatically trims any spaces at the start or end of the output. This is only done at the end of the program, not during._
 
 ## 3. Types
 
@@ -56,7 +60,7 @@ The type of data you input to a function can change the way the function works.
 
 Some functions will always output to a specific type, and this will be addressed in the documentation. For example, `[DIV]` will always output a `float`.
 
-There are functions for each of these types that allow you to convert data to that type.
+There are functions for each of these types that allow you to convert data to that type. Arrays start from 0.
 
 ## 4. Globals
 After a tag runs, all variables created will be deleted. But what if you wanted a variable to stay? This is where global variables come in. These variables will stay even after running, and can be read by other tags!
@@ -65,7 +69,7 @@ To define a global variable, use `[GLOBAL DEFINE]`. To read a global variable, u
 Everyone's tags can read all global variables, but only the owners tags can edit them.
 
 
-⚠️ **warning: currently you can only use the [GLOBAL] function up to 50 times when a tag runs (this is temporary)**
+⚠️ **Currently you can only use the [GLOBAL] function up to 50 times when a tag runs (this is temporary)**
 
 ## 5. Making your own function! (WIP)
 You can create your own functions using the `[FUNCTION]` function...
@@ -85,6 +89,8 @@ To do this, we can use `[ARGS]`.
 Lets say there is a tag called `root`, which has the code in the previous Chapter 5. How could I access that function without re-inventing the wheel?
 This is where `[IMPORT]` comes in. It can import any `[FUNCTION]` from a tag. To import `root`, we just have to do`[IMPORT root]`
 at the start of our code, and now we can freely use it just like any other function!
+
+Be aware, importing a tag will import every function!
 
 ## 8. Publishing your tag
 Here are some helpful commands on publishing your tag!
