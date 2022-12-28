@@ -23,7 +23,7 @@ Takes in 3 arguments. If the first argument's requirements are filled, the secon
 ## loop
 Takes in code as an argument, and then repeats it 'X' times.
 ```scala
-> [LOOP [CHOOSECHAR "abcdefgh12345"] 10]
+> [LOOP 10 [CHOOSECHAR "abcdefgh12345"]]
 
 ['1', 'e', '4', 'd', 'c', 'g', 'g', 'e', 'h', 'f']
 ```
