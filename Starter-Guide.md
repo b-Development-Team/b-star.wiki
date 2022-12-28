@@ -1,17 +1,17 @@
-## B* starter guide
-last updated 13/11/2021
+## B* Starter Guide
+last updated 28/12/2022
 
-B* is a programming language
+Welcome to the B* Starter Guide! B* is a programming language that is used in TBOTC's tag system. A **tag** is a user-made command [...]
 
-## 0. Using the bot
+## 0. Let's Run
 
-To get the list of commands you can use, type `b/help`.
+To run B* code, type `tc/bstar run` following your code. Your code can either be a message or a text file!
 
-## 1. Hello world
+## 1. Hello, world!
 
 Hello world is actually very simple, all you have to do is type:
 
-```
+```scala
 Hello, World!
 ```
 
@@ -20,14 +20,14 @@ like B++, B* effectively echos any strings given to it!
 ## 2. B* Functions
 
 Think of a function as a machine that takes an input, changes said input then outputs the manipulated input.
-For example, the function `[REPEAT]` would repeat something a given amount of times.
+Take the function `[REPEAT]`. In this instance, the machine would repeat something a given amount of times.
 
-Functions can be nested, to create more complex programs.
-This is called functional programming.
+Functions can be **nested**, to create more complex programs.
+This is called fundalmental to a concept called functional programming.
 
-Here is an example of nested functions:
+Here is an example of a nested function:
 
-```
+```scala
 [REPEAT [CONCAT "Hello, " "World!" " "] 10]
 ```
 
@@ -37,7 +37,7 @@ _Notice how I've added a space to the end of the concatenated string. This is so
 
 The string `"Hello, World! "` will then be repeated `10` times to give the output:
 
-```
+```scala
 Hello, World! Hello, World! Hello, World! Hello, World! Hello, World! Hello, World! Hello, World! Hello, World! Hello, World! Hello, World!
 ```
 
@@ -45,52 +45,35 @@ _Also notice how the space at the end was cut off. B* automatically trims any sp
 
 ## 3. Types
 
-The type of data you input to a function can change the way the function works. Let's talk about each one.
+The type of data you input to a function can change the way the function works.
+| Type | Example |
+|--|--|
+| string | `"Hello World!"` |
+| integer | `63467575` |
+| float | `4.1274` |
+| array | `{1, 2, 3, 4, 5}` |
+| function | `[REPEAT "Hello!" 10]` |
 
-### String / Literal
+Some functions will always output to a specific type, and this will be addressed in the documentation. For example, `[DIV]` will always output a `float`.
 
-Think of a string as an array of characters contained within quotes. Just like how a word is made out of multiple characters, a string is completely the same.
+## 4. Globals
+After a tag runs, all variables created will be deleted. But what if you wanted a variable to stay? This is where global variables come in. These variables will stay even after running, and can be read by other tags!
+To define a global variable, use `[GLOBAL DEFINE]`. To read a global variable, use `[GLOBAL VAR]` They both act the same as it's regular counterparts.
 
-**Examples:**
+Everyone's tags can read all global variables, but only the owners tags can edit them.
+
+
+⚠️ **warning: currently you can only use the [GLOBAL] function up to 50 times when a tag runs (this is temporary)**
+
+## 5. Making your own function!
+You can create your own functions using the `[FUNCTION]` function...
+Let's say we want to create a function that gets the square root of a number.
+
+We can do this:
+```scala
+[FUNCTION root {"number"} [POW [VAR number] 0.5]]
 ```
-"Hello, World!"
-"1234567"
-"[WHATS UP]"
-```
-
-### Integer
-
-An Integer is a whole number, so no decimals.
-
-**Examples:**
-```
-101
-367863467575846375
--145252
-```
-
-### Float
-
-A Float is a rational number.
-
-**Examples:**
-```
-101.0
-239548754298534.2352857254
--52181.12
-1.50e40
-```
-
-### Array
-
-An array is a list of data. The listed data does not need to be the same type, but it's recommended, to avoid complexity.
-
-**Examples:**
-```
-[ARRAY 1 2 3 4 5]
-[ARRAY "test" 9999 [REPEAT "hello" 5]]
-```
-
-### Functions
-
-Functions are also types!
+## 6. Creating arguments...
+## 7. Importing functions
+## 8. Publishing your tag
+You can publish your tag by 
