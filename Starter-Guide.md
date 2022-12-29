@@ -2,17 +2,17 @@
 ## B* Starter Guide
 last updated 29/12/2022
 
-Welcome to the B* Starter Guide! B* is a programming language that is used in TBOTC's tag system. A **tag** is a user-made command [...]
+Welcome to the B* Starter Guide! B* is a programming language that is used in TBOTC's tag system.
 
-If you already know B++, check out the [changelog](), and Chapters 3, 5, 7, 9 and 10!
+If you already know B++, check out the [changelog](https://github.com/b-Development-Team/b-star/wiki/Changelog), and Chapters 3, 5, 7, 9 and 10!
 
-Want to know how B* does things compared to Javascript? Check out [Zelo101's JS2B* converter]()!
+Want to know how B* does things compared to Javascript? Check out [Zelo101's JS2B* converter](https://github.com/Zolo101/js-to-bplusplus)!
 
-## 0. Let's Run
+## 0. Before we start.
 
 To run B* code, type `tc/bstar run` following your code. Your code can either be a message or a text file!
 
-To run a B* tag, you can use `tc/bstar [name] (optional arguments)`
+To run a B* tag, you can use `tc/bstar [name] (optional arguments)`. A **tag** is a user-made command that uses B*.
 
 ## 1. Hello, world!
 
@@ -41,7 +41,7 @@ Here is an example of a nested function:
 
 This would first concatenate the three strings `"Hello, "`, `"World!"` and `" "` to `"Hello, World! "`
 
-_Notice how I've added a space to the end of the concatenated string. This is so that there will be a space between every repeated "Hello, World!"._
+🤔 _Notice how I've added a space to the end of the concatenated string. This is so that there will be a space between every repeated "Hello, World!"._
 
 The string `"Hello, World! "` will then be repeated `10` times to give the output:
 
@@ -106,7 +106,7 @@ But what happens if somebody forgets to add an input? Lets add a check that tell
 ``` 
 If an argument exists, we can continue knowing that the code wont error. But if not, we can politely tell the user to add one!
 
-But we haven't solved all the edge cases. What if the user foolishly gives us a string? Try and figure out how to do this!
+But we haven't solved all the edge cases. What if the user gives us a string of text? Try to figure out how to solve this!
 
 ## 7. Importing functions
 Lets say there is a tag called `root`, which has the code in the previous Chapter 5. How could I access that function without re-inventing the wheel?
