@@ -6,7 +6,7 @@ Welcome to the B* Starter Guide! B* is a programming language that is used in TB
 
 If you already know B++, check out the [changelog](https://github.com/b-Development-Team/b-star/wiki/Changelog), and Chapters 3, 5, 7, 9 and 10!
 
-Want to know how B* does things compared to Javascript? Check out [Zelo101's JS2B* converter](https://github.com/Zolo101/js-to-bplusplus)!
+Want to know how B* does things compared to Javascript? Check out [Zelo101's JS2B* converter](https://js2bstar.zelo.dev/)!
 
 ## 0. Before we start.
 
