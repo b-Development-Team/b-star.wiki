@@ -66,6 +66,8 @@ Some functions will always output to a specific type, and this will be addressed
 
 There are functions for each of these types that allow you to convert data to that type. Arrays start from 0.
 
+🤔 _If you see a type in the documentation that is just `number`, that means you can use a mix of integers or floats!_
+
 ## 4. Globals
 After a tag runs, all variables created will be deleted. But what if you wanted a variable to stay? This is where global variables come in. These variables will stay even after running, and can be read by other tags!
 To define a global variable, use `[GLOBAL DEFINE]`. To read a global variable, use `[GLOBAL VAR]` They both act the same as it's regular counterparts.
