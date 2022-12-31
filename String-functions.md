@@ -1,55 +1,75 @@
 These are the functions that take in sequences of characters (strings) in as input.
-
-woah letters
 ## choosechar
 Chooses a random character from a string.
+
+`[CHOOSECHAR (characters: string)]`
+
+Example code:
 ```scala
-> [CHOOSECHAR "abcdefgh12345"]
+[CHOOSECHAR "abcdefgh12345"]
+> h
 
-h
-
-> [LOOP 10 [CHOOSECHAR "abcdefgh12345"]]
-
-['1', 'e', '4', 'd', 'c', 'g', 'g', 'e', 'h', 'f']
+[LOOP 10 [CHOOSECHAR "abcdefgh12345"]]
+> ['1', 'e', '4', 'd', 'c', 'g', 'g', 'e', 'h', 'f']
 ```
 ## concat
-Puts two or more strings together.
-```scala
-> [CONCAT "ja" "ja"]
+Puts one or more strings together.
 
-jaja
+`[CONCAT (string1: string) (string2: optional string) (string3: optional string)... etc]`
+
+Example code:
+```scala
+[CONCAT "ja" "ja"]
+> jaja
 ```
 ## j
-the best command. Outputs "j" as many times as the number you send next.
+Objectively the best command. Outputs "j" as many times as the number you send next.
 
-[[https://user-images.githubusercontent.com/49661996/158074690-36d13a07-5954-45b2-b1f9-89b079427d0e.png]]
+`[J (amount: int (1-250))]`
 
-👍
+Example code:
+```scala
+[J 3]
+> jjj
+```
 ## length
 Tells you the length of a specified string.
-```scala
-> [LENGTH "jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj"]
 
-250
+`[LENGTH (base: string)]`
+
+Example code:
+```scala
+[LENGTH "jjj"]
+> 3
 ```
 ## repeat
 Repeats the given string the specified amount of times.
-```scala
-> [REPEAT "please send help I am locked in Infernos basement " 2]
 
-please send help I am locked in Infernos basement please send help I am locked in Infernos basement
+`[REPEAT (base: string) (times: integer)]`
+
+Example code:
+```scala
+[REPEAT "abc" 2]
+> abcabc
 ```
 ## replace
-Replaces a string within a given string with another string.
-```scala
-> [REPLACE "please send help I am locked in Infernos basement" "please send help" "yay"]
+Replaces a string within a given string with another string.  
+Replaces all instances at once, not just the first one.
 
-yay I am locked in Infernos basement
+`[REPLACE (base: string) (replace: string) (replace with: string)]`
+
+```scala
+[REPLACE "please send help I am locked in Infernos basement" "please send help" "yay"]
+> yay I am locked in Infernos basement
 ```
 ## slice
-Sends the portion of a string inbetween the 2 specified character positions.
-```scala
-> [SLICE "please send help I am locked in Infernos basement" 17 49]
+Sends the portion of a string in between the two specified character positions, or cuts an array between the two indexes.  
+Does not include the end character.
 
-I am locked in Infernos basement
+`[SLICE (base: string) (start: int) (stop: int) (step: int)]`
+
+```scala
+[SLICE "abcdefghijk" 2 5 2]
+
+> ceg
 ```
