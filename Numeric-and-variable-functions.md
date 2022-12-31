@@ -43,7 +43,7 @@ Example code:
 ```
 ## var
 Runs a defined variable.  
-*Keep in mind this must be done in the same program, as it is not a global variable. Information about global variables can be found in **Metafunctions**.*
+*Keep in mind this must be done in the same program, as it is not a global variable. Information about global variables can be found in **[[Metafunctions|Meta functions]]**.*
 
 `[VAR (variable name: string)]`
 
