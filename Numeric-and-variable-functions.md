@@ -4,11 +4,8 @@
 
 Sets the value of a variable. 
 
-`[DEFINE (variable name) (value)]`
+`[DEFINE (variable name: string) (value: any)]`
 
-Variable name: any string
-
-Value: any value
 ```scala
 [DEFINE variable 9002]
 > (no output)
