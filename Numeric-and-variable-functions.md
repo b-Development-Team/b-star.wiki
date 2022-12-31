@@ -1,4 +1,3 @@
-# Numeric & variable functions
 ## define
 **aliases: def**
 
@@ -6,32 +5,49 @@ Sets the value of a variable.
 
 `[DEFINE (variable name: string) (value: any)]`
 
+Example code:
 ```scala
 [DEFINE variable 9002]
 > (no output)
 ```
 ## randint
-Gives a random integer between the two values given. 
+Gives a random integer between the two integers given.
+
+`[RANDINT (minimum: integer) (maximum: integer)]`
+ 
+Example code:
 ```scala
 [RANDINT 1 10]
 > 7
 ```
 ## random
 Gives a random number between the two values given.
+
+`[RANDOM (minimum: number) (maximum: number)]`
+
+Example code:
 ```scala
-[RANDINT 1 10]
+[RANDOM 1 10]
 > 4.659192591259877
 ```
 
 ## time
 Shows the seconds that have passed since January 1st 1970 unix time.
+
+`[TIME] (no args)`
+
+Example code:
 ```scala
 [TIME]
 > 1647201195.1085777
 ```
 ## var
-Runs a defined variable. 
+Runs a defined variable.  
 *Keep in mind this must be done in the same program, as it is not a global variable. Information about global variables can be found in **Metafunctions**.*
+
+`[VAR (variable name: string)]`
+
+Example code:
 ```scala
 [VAR variable]
 > 9002
