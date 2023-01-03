@@ -1,5 +1,5 @@
 ## define
-Sets the value of a variable. Does not save between uses
+Sets the value of a variable. Does not save between uses of a tag, but does save during execution.
 
 `[DEFINE (variable name: string) (value: any)]`
 
