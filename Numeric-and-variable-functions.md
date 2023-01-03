@@ -1,5 +1,5 @@
 ## define
-Sets the value of a variable. Does not save!
+Sets the value of a variable. Does not save between uses
 
 `[DEFINE (variable name: string) (value: any)]`
 
@@ -9,7 +9,7 @@ Example code:
 > (no output)
 ```
 ## randint
-Gives a random integer between the two integers given.
+Gives a random integer between the two integers given, inclusive.
 
 `[RANDINT (minimum: integer) (maximum: integer)]`
  
@@ -19,7 +19,7 @@ Example code:
 > 7
 ```
 ## random
-Gives a random number between the two values given.
+Gives a random number between the two values given. Can be inclusive or not depending on floating-point randomness.
 
 `[RANDOM (minimum: number) (maximum: number)]`
 
