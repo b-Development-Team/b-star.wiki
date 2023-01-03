@@ -1,7 +1,7 @@
 ## define
 **aliases: def**
 
-Sets the value of a variable. 
+Sets the value of a variable. Does not save!
 
 `[DEFINE (variable name: string) (value: any)]`
 
