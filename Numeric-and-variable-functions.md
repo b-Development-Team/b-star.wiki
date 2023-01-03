@@ -40,7 +40,7 @@ Example code:
 > 1647201195.1085777
 ```
 ## var
-Runs a defined variable.  
+Gets a defined variable.  
 *Keep in mind this must be done in the same program, as it is not a global variable. Information about global variables can be found in **[[Metafunctions|Meta functions]]**.*
 
 `[VAR (variable name: string)]`
