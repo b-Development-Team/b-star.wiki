@@ -1,24 +1,28 @@
 # Control flow
 ## compare
 Determines if a given statement is true.
+
+`[COMPARE (num1: number) (check: string of larger-than (>), smaller-than (<), larger-or-equal-to (>=), smaller-or-equal-to (<=), equal-to (= or ==), and not-equal-to (!=)) (num2: number)]`
+
+Example code:
 ```scala
-> [COMPARE 3 == 3]
+[COMPARE 3 == 3]
 
-true
+> true
 
-> [COMPARE 5 == 3]
+[COMPARE 5 == 3]
 
-false
+> false
 
 ```
 ## if
 Takes in 3 arguments. If the first argument's requirements are filled, the second argument is run. If not, the third argument is run.
 ```scala
-> [IF [COMPARE 7 == 3] [USERNAME] "no idito"]
-"no idito"
+[IF [COMPARE 7 == 3] [USERNAME] "no, 7 is not equivalent to 3"]
+> "no, 7 is not equivalent to 3"
 
-> [IF [COMPARE 3 == 3] [USERNAME] "no idito"]
-"Navy"
+[IF [COMPARE 3 == 3] [USERNAME] "no, 3 is not equivalent to 3"]
+> "Infernity"
 ```
 ## loop
 Takes in code as an argument, and then repeats it 'X' times.
