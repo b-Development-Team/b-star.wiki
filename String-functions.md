@@ -15,12 +15,15 @@ Example code:
 ## concat
 Puts one or more strings together.
 
-`[CONCAT (string1: string) (string2: optional string) (string3: optional string)... etc]`
+`[CONCAT (string1: string) (string2: string...)]`
 
 Example code:
 ```scala
 [CONCAT "ja" "ja"]
 > jaja
+
+[CONCAT "ja" "ja" "ja"]
+> jajaja
 ```
 ## j
 Objectively the best command. Outputs "j" as many times as the number you send next.
