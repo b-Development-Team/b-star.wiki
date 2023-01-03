@@ -13,7 +13,5 @@ Changes from B++ to B*
 	- Tries to run a function. If the function errors, it runs a second function.
 - **WHILE**
 	- Runs a function repeatedly until a condition is false.
-- **JOINALL**
-	- 
 - **J**
 	- Repeats 'j' an X amount of times. Its... useful for quick testing and debugging?
