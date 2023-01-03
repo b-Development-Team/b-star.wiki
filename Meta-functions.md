@@ -5,10 +5,10 @@ Creates a function that can be reused in your tag.
 
 Example code:
 ```scala
-> [FUNC root [ARRAY "number"] [POW [VAR number] 0.5]]
-> [root 144]
+[FUNC root [ARRAY "number"] [POW [VAR number] 0.5]]
+[root 144]
 
-12.0
+> 12.0
 ```
 
 ## global define
@@ -42,9 +42,9 @@ In the example, B* is importing a tag named `root`, which contains the function 
 
 Example code:
 ```scala
-> [IMPORT root] [root 144]
+[IMPORT root] [root 144]
 
-12.0
+> 12.0
 ```
 
 ## username
@@ -54,9 +54,9 @@ No arguments.
 
 Example code:
 ```scala
-> [USERNAME]
+[USERNAME]
 
-Infernity
+> Infernity
 ```
 
 ## userid
@@ -66,7 +66,7 @@ No arguments.
 
 Example code:
 ```scala
-> [USERID]
+[USERID]
 
-230873196247777280
+> 230873196247777280
 ```
