@@ -1,13 +1,18 @@
 ## func
 Creates a function that can be reused in your tag.
+
+`[FUNC (name: string) (arguments: array) (code: function)]
+
+Example code:
 ```scala
-> [FUNC root [ARRAY "number"] [POW [VAR number] 0.5]] [root 144]
+> [FUNC root [ARRAY "number"] [POW [VAR number] 0.5]]
+> [root 144]
 
 12.0
 ```
 
 ## global define
-Sets a global variable, that can only be edited by your tags.
+Sets a global variable, that can only be edited by your tags. Acts the same as
 
 ## global var
 Gets a global variable
