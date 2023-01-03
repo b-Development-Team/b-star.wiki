@@ -1,6 +1,8 @@
 # B* Changelog
-Changes from B++ to B*
-## New functions!
+Changes from B++ to B* and in B* versions.
+
+## B* Release 1.1.0 for TBOTC
+### New functions!
 - **FUNC / FUNCTION**
 	- Lets you create your own functions!
 - **IMPORT**
@@ -15,3 +17,5 @@ Changes from B++ to B*
 	- Runs a function repeatedly until a condition is false.
 - **J**
 	- Repeats 'j' an X amount of times. Its... useful for quick testing and debugging?
+- **RETURN**
+	- Can return out of a loop automatically with an output.
