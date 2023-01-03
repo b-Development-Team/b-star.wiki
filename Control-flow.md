@@ -2,7 +2,8 @@
 ## compare
 Determines if a given statement is true.
 
-`[COMPARE (num1: number) (check: string of larger-than (>), smaller-than (<), larger-or-equal-to (>=), smaller-or-equal-to (<=), equal-to (= or ==), and not-equal-to (!=)) (num2: number)]`
+`[COMPARE (num1: number) (check: operator) (num2: number)]`  
+`operator is a string of larger-than (>), smaller-than (<), larger-or-equal-to (>=), smaller-or-equal-to (<=), equal-to (= or ==), or not-equal-to (!=)`
 
 Example code:
 ```scala
