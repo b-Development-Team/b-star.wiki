@@ -44,13 +44,23 @@ Example code:
 ## try
 Tries to run code. If the code returns an error, it runs the second argument given.
 
-`[TRY (code: function) (error: function or string)
+`[TRY (code: function) (error: function or string)]`
 
 Example code:
 ```scala
 > [TRY [DIV 0 0] "error: oh no 0/0 is an error"]
 
 "error: oh no 0/0 is an error"
+```
+## RETURN
+Returns out of a loop with a value, even if conditions are not met. Returns at end of a loop. Also works with WHILE.
+`[RETURN (return val: any)]`
+
+Example code:
+```scala
+> [DEFINE x 0] [WHILE [COMPARE [VAR x] < 3] [DEFINE x [ADD [VAR x] 1]]] [RETURN "a"]]
+
+"a"
 ```
 ## while
 Runs the second argument repeatedly until the first argument is false.
