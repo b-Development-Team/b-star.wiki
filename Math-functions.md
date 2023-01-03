@@ -3,7 +3,17 @@ These are the functions that have a relation to math (i know, surprising). In ot
 
 ## abs
 Returns the absolute value of a number.
-Ex. `[ABS 24]` -> `24`, `[ABS -1289718237]` -> `1289718237`
+
+`[ABS (number: number)]`
+
+Example code: 
+```scala
+[ABS 101]
+> 101
+
+[ABS -101]
+> 101
+```
 ## add, div, mod, mul, pow, sub
 Adds 2 or more numbers together.
 
