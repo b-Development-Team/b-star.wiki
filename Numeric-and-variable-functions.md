@@ -9,7 +9,7 @@ Example code:
 > (no output)
 ```
 ## randint
-Gives a random integer between the two integers given, inclusive.
+Gives a random integer between the two integers given, inclusive for minimum and exclusive for maximum.
 
 `[RANDINT (minimum: integer) (maximum: integer)]`
  
