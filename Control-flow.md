@@ -66,7 +66,7 @@ Example code:
 ## while
 Runs the second argument repeatedly until the first argument is false.
 
-`[WHILE (keepGoing: bool) (func1: function) (func2: function...)]
+`[WHILE (keepGoing: bool) (func1: function) (func2: function...)]`
 ```scala
 > [DEFINE x 0] [WHILE [COMPARE [VAR x] < 3] [DEFINE x [ADD [VAR x] 1]]] [CONCAT "hi x is " [VAR x] " right now | "]]
 
