@@ -50,7 +50,7 @@ Example code:
 ## user
 Gets various stats about a user.
 
-`[USER (info: user stat)`  
+`[USER (info: user stat)]`  
 `user stat is one of: name, id, discriminator, avatar, created_at, or display_name`
 
 Example code:
