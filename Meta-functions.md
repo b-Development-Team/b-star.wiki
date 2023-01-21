@@ -51,7 +51,7 @@ Example code:
 Gets various stats about a user.
 
 `[USER (info: user stat)]`  
-`user stat is one of: name, id, discriminator, avatar, created_at, or display_name`
+`user stat is one of: name, id, discriminator, avatar, created_at, display_name, color, or accent_color`
 
 Example code:
 ```scala
