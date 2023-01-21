@@ -47,6 +47,19 @@ Example code:
 > 12.0
 ```
 
+## user
+Gets various stats about a user.
+
+`[USER (info: user stat)`  
+`user stat is one of: name, id, discriminator, avatar, created_at, or display_name`
+
+Example code:
+```scala
+[USER name]
+
+> Infernity
+```
+
 ## username
 Gets the discord username (not nickname) of the user who used the command.
 
