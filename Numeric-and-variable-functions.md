@@ -32,7 +32,7 @@ Example code:
 ## time
 Shows the seconds that have passed since January 1st 1970 unix time.
 
-`[TIME] (no args)`
+No arguments.
 
 Example code:
 ```scala
