@@ -44,7 +44,7 @@ Example code:
 ## try
 Tries to run code. If the code returns an error, it runs the second argument given.
 
-`[TRY (code: function) (error: function or string)]`
+`[TRY (code: function) (on error: function or string)]`
 
 Example code:
 ```scala
