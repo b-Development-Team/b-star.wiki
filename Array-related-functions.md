@@ -94,5 +94,5 @@ Iterates over an array. `map.iterator` and `map.i` is set for each element in th
 Example code:
 ```scala
 > [MAP [ADD [VAR map.iterator] 5] [ARRAY 1 2 3]]
-[7, 8, 9]
+[6, 7, 8]
 ```
